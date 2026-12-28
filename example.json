@@ -1,0 +1,135 @@
+{
+  "suites": [
+    {
+      "title": "checkout.spec.ts",
+      "suites": [
+        {
+          "title": "Checkout",
+          "specs": [
+            {
+              "title": "Add coffee to basket",
+              "tests": [
+                {
+                  "projectName": "Chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "retry": 0,
+                      "duration": 780,
+                      "attachments": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Collect in store without delivery fee",
+              "tests": [
+                {
+                  "projectName": "Chromium",
+                  "expectedStatus": "passed",
+                  "status": "unexpected",
+                  "results": [
+                    {
+                      "status": "failed",
+                      "retry": 0,
+                      "duration": 907,
+                      "attachments": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Apply a voucher",
+              "tests": [
+                {
+                  "projectName": "Chromium",
+                  "expectedStatus": "passed",
+                  "status": "flaky",
+                  "results": [
+                    {
+                      "status": "failed",
+                      "retry": 0,
+                      "duration": 1034,
+                      "attachments": []
+                    },
+                    {
+                      "status": "passed",
+                      "retry": 1,
+                      "duration": 1084,
+                      "attachments": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Confirm payment",
+              "tests": [
+                {
+                  "projectName": "Chromium",
+                  "expectedStatus": "skipped",
+                  "status": "skipped",
+                  "results": [
+                    {
+                      "status": "skipped",
+                      "retry": 0,
+                      "duration": 0,
+                      "attachments": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Restore the cart after reload",
+              "tests": [
+                {
+                  "projectName": "Chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "retry": 0,
+                      "duration": 1288,
+                      "attachments": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Display the VAT summary",
+              "tests": [
+                {
+                  "projectName": "Chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "retry": 0,
+                      "duration": 1415,
+                      "attachments": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "expected": 3,
+    "unexpected": 1,
+    "skipped": 1,
+    "flaky": 1
+  }
+}

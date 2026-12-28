@@ -1,0 +1,14 @@
+node_modules/
+.npmrc
+.env
+.env.*
+*.log
+*.tgz
+*.docx
+*.zip
+*.pdf
+results*.json
+*profile*.json
+*Agency*.json
+test-results/
+playwright-report/

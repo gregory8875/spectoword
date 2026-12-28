@@ -1,0 +1,49 @@
+{
+  "name": "spectoword",
+  "version": "1.0.3",
+  "description": "Turn Playwright Test JSON into an editable Word (.docx) report. Keep failures, retries and skipped tests visible in QA and client reviews. Runs locally.",
+  "type": "module",
+  "bin": {
+    "spectoword": "./cli.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "keywords": [
+    "playwright",
+    "playwright-report",
+    "docx",
+    "word",
+    "qa",
+    "test-report",
+    "uat",
+    "test-automation",
+    "playwright-json",
+    "test-results",
+    "client-handover"
+  ],
+  "files": [
+    "cli.mjs",
+    "review-tip.mjs",
+    "normalise.mjs",
+    "word.mjs",
+    "config.mjs",
+    "example.mjs",
+    "example.json",
+    "LICENSE",
+    "README.md",
+    "handover.sh"
+  ],
+  "homepage": "https://spectoword.gambit8875.chatgpt.site/",
+  "dependencies": {
+    "docx": "9.6.1"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
